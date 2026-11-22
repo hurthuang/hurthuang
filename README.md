@@ -9,19 +9,23 @@ Building web-based assistive tools and NVDA add-ons for braille education.
 ## 專案 Projects
 
 **[vi-tools](https://hurthuang.github.io/vi-tools/)** — 視障輔助工具集  
-供教師製作教材的瀏覽器端工具：文字轉點字、點字轉文字、數學點字（Nemeth）、文件整理、UEB G2 查詢、[點字輸入](https://hurthuang.github.io/vi-tools/braille-input.html)。  
-Browser-based tools for creating teaching materials: braille translation, back-translation, Nemeth math, document processing, UEB G2 lookup, braille input.
+老師在瀏覽器製作點字、觸圖、語音教材，資料不上傳：文字轉點字、點字轉文字、數學點字（Nemeth）、版面整理（試卷轉無障礙）、朗讀與音檔、觸圖製作、音樂點字、珠算練習等；另有 Windows 桌面版。  
+Browser-based tools for braille, tactile graphics and audio materials (files stay on your computer): braille translation, back-translation, Nemeth math, exam layout, audio, tactile graphics, music braille, abacus practice. Windows desktop app available.
+
+**[vi-tools 辨識套件](https://github.com/hurthuang/vi-tools-recognizer)** — 在自己電腦上把試卷、講義辨識成文字與算式（也可辨識五線譜），搭配 vi-tools 版面整理使用。
 
 **NVDA 附加元件 Add-ons**
 
 | | |
 |---|---|
-| [6d-IME](https://github.com/hurthuang/6d-IME) | 六點點字鍵盤多模式輸入 |
-| [DictSwitcher](https://github.com/hurthuang/NVDA-DictSwitcher) | 語音字典快速切換 |
-| [zhDict](https://github.com/hurthuang/zhDict) | 國語字典查詢 |
-| [brailleTableSwitcher](https://github.com/hurthuang/NVDA-brailleTableSwitcher) | 點字表快速切換 |
-| [brailleExport](https://github.com/hurthuang/NVDA-brailleExport) | 點字輸出匯出 |
-| [metecBD](https://github.com/hurthuang/metecBD-nvda-addon) | metecBD 顯示器驅動 |
+| [豪點輸入法 6d-IME](https://github.com/hurthuang/6d-IME) | 點字鍵盤輸入：注音點字、縮點、電腦點字、UEB、Nemeth |
+| [DictSwitcher](https://github.com/hurthuang/NVDA-DictSwitcher) | 讀音字庫切換：破音字修正、注音點字、數學點字讀音 |
+| [brailleTableSwitcher](https://github.com/hurthuang/NVDA-brailleTableSwitcher) | 點字表快速切換：中文、UEB、縮點、注音點字 |
+| [zhDict](https://github.com/hurthuang/zhDict) | 國語字典與英文翻譯查詢 |
+| [brailleExport](https://github.com/hurthuang/NVDA-brailleExport) | 點字輸出匯出成檔案 |
+| [metecBD](https://github.com/hurthuang/metecBD-nvda-addon) | Metec BD 點字顯示器驅動 |
+
+**[縮點 zh-tw-short](https://github.com/hurthuang/zh-tw-short)** — 調號併入第七、八點的注音點字實驗規則（CC BY 4.0）
 
 **[英文單字測驗](https://hurthuang.github.io/en-voc/)**
 
