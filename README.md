@@ -16,7 +16,7 @@ Browser-based tools for braille, tactile graphics and audio materials (files sta
 
 **NVDA 附加元件 Add-ons**
 
-| | |
+| 附加元件 | 說明 |
 |---|---|
 | [豪點輸入法 6d-IME](https://github.com/hurthuang/6d-IME) | 點字鍵盤輸入：注音點字、縮點、電腦點字、UEB、Nemeth |
 | [DictSwitcher](https://github.com/hurthuang/NVDA-DictSwitcher) | 讀音字庫切換：破音字修正、注音點字、數學點字讀音 |
@@ -24,6 +24,7 @@ Browser-based tools for braille, tactile graphics and audio materials (files sta
 | [zhDict](https://github.com/hurthuang/zhDict) | 國語字典與英文翻譯查詢 |
 | [brailleExport](https://github.com/hurthuang/NVDA-brailleExport) | 點字輸出匯出成檔案 |
 | [metecBD](https://github.com/hurthuang/metecBD-nvda-addon) | Metec BD 點字顯示器驅動 |
+| [大字顯示 largePrint](https://github.com/hurthuang/NVDA-largePrint) | 游標所在文字、輸入法選字放大顯示，可加注音 |
 
 **[縮點 zh-tw-short](https://github.com/hurthuang/zh-tw-short)** — 調號併入第七、八點的注音點字實驗規則（CC BY 4.0）
 
