@@ -25,6 +25,7 @@ Browser-based tools for braille, tactile graphics and audio materials (files sta
 | [brailleExport](https://github.com/hurthuang/NVDA-brailleExport) | 點字輸出匯出成檔案 |
 | [metecBD](https://github.com/hurthuang/metecBD-nvda-addon) | Metec BD 點字顯示器驅動 |
 | [大字顯示 largePrint](https://github.com/hurthuang/NVDA-largePrint) | 游標所在文字、輸入法選字放大顯示，可加注音 |
+| [Nemeth 數學式 nemethWord](https://github.com/hurthuang/NVDA-nemethWord) | 用點字打 Nemeth，在 Word、LibreOffice 插入與修改數學式；也讓 NVDA 讀得到 MathType 算式 |
 
 **[縮點 zh-tw-short](https://github.com/hurthuang/zh-tw-short)** — 調號併入第七、八點的注音點字實驗規則（CC BY 4.0）
 
